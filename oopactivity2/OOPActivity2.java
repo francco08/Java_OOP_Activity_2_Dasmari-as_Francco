@@ -47,7 +47,7 @@ public class OOPActivity2 {
         
         System.out.println("Distance between point A and point B: " + pointA.calculateDistance(pointB));
         double slope1 = pointA.calculateSlope(pointB);
-        if (slope1 == -1) {
+        if (slope1 == Double.NaN) {
             System.out.println("Slope of the line AB: Undefined");
         } else {
             System.out.println("Slope of the line AB: " + slope1);
@@ -55,7 +55,7 @@ public class OOPActivity2 {
         
         System.out.println("Distance between point B and point C: " + pointB.calculateDistance(pointC));
         double slope2 = pointB.calculateSlope(pointC);
-        if (slope2 == -1) {
+        if (slope2 == Double.NaN) {
             System.out.println("Slope of the line BC: Undefined");
         } else {
             System.out.println("Slope of the line BC: " + slope2);
@@ -63,7 +63,7 @@ public class OOPActivity2 {
         
         System.out.println("Distance between point C and point A: " + pointC.calculateDistance(pointA));
         double slope3 = pointC.calculateSlope(pointA);
-        if (slope3 == -1) {
+        if (slope3 == Double.NaN) {
             System.out.println("Slope of the line CA: Undefined");
         } else {
             System.out.println("Slope of the line CA: " + slope3);
