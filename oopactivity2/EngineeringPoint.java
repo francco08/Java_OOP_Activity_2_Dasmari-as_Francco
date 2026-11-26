@@ -39,7 +39,7 @@ public class EngineeringPoint {
     
     double calculateSlope(EngineeringPoint point) {
         if (this.x == point.x) {
-            return -1;
+            return Double.NaN;
         }
         return (point.y - this.y) / (point.x - this.x);
     }
